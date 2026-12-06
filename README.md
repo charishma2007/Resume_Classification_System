@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ResumeAI: Enterprise Resume Classification & Recruiter Screening Platform
 
 An end-to-end recruiter platform combining Natural Language Processing (NLP), trained Machine Learning classification, transparent candidate ranking against Job Descriptions, and Microsoft Word (`.docx`) report generation.
@@ -221,3 +222,6 @@ The system generates styled Microsoft Word documents via `python-docx`:
 - **Assistive Technology**: Automated scores and ML role confidence are designed to accelerate high-volume resume triage. They do not replace human recruitment judgment.
 - **Fair Screening**: Demographic attributes (names, gender, age, location) are excluded from matching scores.
 - **Defensive Ingestion**: Only PDF files are accepted (`%PDF` header validation). File uploads are limited to 15MB per document and 100 documents per batch. Scanned or empty PDFs are flagged as `OCR Required` rather than returning ungrounded predictions.
+=======
+# Resume_Classification_System
+>>>>>>> 977d49888f4a746c62c92a9ddbc1eb446b921ef9
