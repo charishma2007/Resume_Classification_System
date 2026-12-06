@@ -1,0 +1,111 @@
+:root {
+  /* Warm editorial SaaS palette */
+  --bg-page: #F5F6F4;
+  --bg-surface: #FFFFFF;
+  --bg-surface-subtle: #FAFBFA;
+  --bg-hover: #F2F5F3;
+  
+  --border-subtle: #E1E6E1;
+  --border-strong: #CDD4CE;
+  --border-focus: #176B5B;
+
+  --text-primary: #202824;
+  --text-secondary: #6B756F;
+  --text-muted: #8E9992;
+
+  --accent-primary: #176B5B;
+  --accent-hover: #125447;
+  --accent-subtle: #EAF2EF;
+  --accent-border: #BBD5CD;
+
+  --status-success-bg: #E8F3EC;
+  --status-success-text: #1E6B3E;
+  --status-success-border: #C6E4D1;
+
+  --status-warning-bg: #FFF3DB;
+  --status-warning-text: #8A5B00;
+  --status-warning-border: #FBE3B5;
+
+  --status-error-bg: #FBEAEA;
+  --status-error-text: #A62B2B;
+  --status-error-border: #F7C8C8;
+
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 4px 14px -2px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 12px 28px -4px rgba(0, 0, 0, 0.08);
+  --shadow-modal: 0 24px 48px -12px rgba(0, 0, 0, 0.16);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  min-height: 100vh;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+input, button, select, textarea {
+  font-size: 0.92rem;
+  font-family: inherit;
+}
+
+/* Animations - subtle and professional */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom Scrollbar - refined light */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-page);
+}
+::-webkit-scrollbar-thumb {
+  background: #D5DDD6;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B4BFB6;
+}
